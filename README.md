@@ -45,4 +45,12 @@ O roteiro passo a passo para a demonstração está em [`DEMONSTRACAO.md`](DEMON
 - `app/`: aplicação Android (Java, XML, AppCompat e RecyclerView).
 - `backend/`: WebService HTTP Node.js e armazenamento JSON em arquivo.
 
-Para publicar o código, crie um repositório Git e envie a pasta do projeto. Não inclua `local.properties` nem credenciais de servidor.
+## Repositório Git
+
+O código-fonte está em [pedromatosdev/ReflexoSeguro](https://github.com/pedromatosdev/ReflexoSeguro). Para clonar o projeto:
+
+```sh
+git clone https://github.com/pedromatosdev/ReflexoSeguro.git
+```
+
+O arquivo `local.properties` não deve ser versionado, pois contém o caminho local do Android SDK.
