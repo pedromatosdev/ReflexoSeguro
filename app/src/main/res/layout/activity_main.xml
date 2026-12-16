@@ -1,0 +1,9 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:gravity="center" android:padding="28dp" android:background="#f8fafc" android:layout_width="match_parent" android:layout_height="match_parent">
+ <TextView android:text="⚡" android:textSize="64sp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+ <TextView android:text="REFLEXO SEGURO" android:textStyle="bold" android:textSize="30sp" android:textColor="#172554" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+ <TextView android:text="Toque nos alvos. Fuja das bombas." android:textSize="16sp" android:textColor="#475569" android:layout_marginTop="8dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+ <TextView android:id="@+id/record" android:text="Seu recorde: 0" android:textStyle="bold" android:textSize="20sp" android:textColor="#ea580c" android:layout_marginTop="36dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+ <Button android:id="@+id/start" android:text="JOGAR" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp"/>
+ <Button android:id="@+id/history" android:text="Histórico de Jogadas" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp"/>
+ <TextView android:text="30 segundos • acerte 🟢 +10 • evite 💣 −15" android:textSize="14sp" android:textColor="#64748b" android:gravity="center" android:layout_marginTop="28dp" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+</LinearLayout>

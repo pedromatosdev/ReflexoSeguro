@@ -1,0 +1,9 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:padding="20dp" android:background="#f8fafc" android:layout_width="match_parent" android:layout_height="match_parent">
+ <LinearLayout android:orientation="horizontal" android:gravity="center_vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+  <TextView android:id="@+id/score" android:text="Pontos: 0" android:textStyle="bold" android:textSize="22sp" android:textColor="#172554" android:layout_weight="1" android:layout_width="0dp" android:layout_height="wrap_content"/>
+  <TextView android:id="@+id/time" android:text="30 s" android:textStyle="bold" android:textSize="22sp" android:textColor="#ea580c" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+ </LinearLayout>
+ <TextView android:id="@+id/instruction" android:text="Toque apenas nos alvos verdes!" android:textSize="16sp" android:gravity="center" android:layout_marginTop="12dp" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+ <FrameLayout android:id="@+id/arena" android:background="#e2e8f0" android:layout_marginTop="18dp" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
+ <Button android:id="@+id/quit" android:text="Desistir" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp"/>
+</LinearLayout>
